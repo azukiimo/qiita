@@ -66,7 +66,7 @@
 * sample_42.ipynb: [Llama化編・RMSNorm・SwiGLU](https://qiita.com/AzukiImo/items/657dbf034d64134b98ac)
 * sample_43.ipynb: [Llama化編・動的KVキャッシュ](https://qiita.com/AzukiImo/items/e7b06ea544eb17424409)
 * sample_44.ipynb: [Llama化編・静的KVキャッシュ](https://qiita.com/AzukiImo/items/00fae5c65fc177929ef7)
-
+* sample_45.ipynb: [Llama化編・RoPE](https://qiita.com/AzukiImo/items/50f357fd863e5693e479)
 
 
 ## Content
