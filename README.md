@@ -67,7 +67,7 @@
 * sample_43.ipynb: [Llama化編・動的KVキャッシュ](https://qiita.com/AzukiImo/items/e7b06ea544eb17424409)
 * sample_44.ipynb: [Llama化編・静的KVキャッシュ](https://qiita.com/AzukiImo/items/00fae5c65fc177929ef7)
 * sample_45.ipynb: [Llama化編・RoPE](https://qiita.com/AzukiImo/items/50f357fd863e5693e479)
-
+* sample_46.ipynb: [Llama化編・RoPE+KVキャッシュ](https://qiita.com/AzukiImo/items/93182f211d30be0a01f3)
 
 ## Content
 ### About this Repository
